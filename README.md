@@ -32,7 +32,7 @@ You get:
 Clone this repository into your skills folder, then install the Python packages:
 
 ```powershell
-git clone https://github.com/asneakyromanian/dance-to-roblox.git "$env:USERPROFILE\.claude\skills\dance-to-roblox"
+git clone https://github.com/asneakyromanian/bouncy.git "$env:USERPROFILE\.claude\skills\dance-to-roblox"
 pip install -r "$env:USERPROFILE\.claude\skills\dance-to-roblox\requirements.txt"
 ```
 
