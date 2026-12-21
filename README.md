@@ -38,7 +38,7 @@ pip install -r "$env:USERPROFILE\.claude\skills\dance-to-roblox\requirements.txt
 
 ## Use
 
-Give Claude a link, for example: "Recreate this dance on my R15 rig: <link>".
+Give Claude a link, for example: "Recreate this dance on my R15 rig: https://...".
 
 If you already have a video file, the scripts also work by hand:
 
@@ -51,7 +51,7 @@ Settings go in `MyDance/dance.json`. [SKILL.md](SKILL.md) explains all of them.
 
 ## Bouncy Model
 
-![The Bouncy Model from the front, from the side and posed](examples/bouncy_model.png)
+![The Bouncy Model from the front, from the side and posed](examples/bouncy_model_r15.png)
 
 [models/Bouncy_Model.blend](models/Bouncy_Model.blend) is the R15 character from the video above.
 
