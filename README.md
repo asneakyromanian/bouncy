@@ -4,7 +4,7 @@ A skill for Claude Code. You give it a dance video (a link or a file). It rebuil
 
 ![iShowSpeed's Balun dance on the left, the same dance on an R15 Roblox character on the right](examples/balun.webp)
 
-*Left: the original by [iShowSpeed on TikTok](https://www.tiktok.com/@ishowspeed/video/7715653287764102431). Right: what the skill made from it. The original clip belongs to its creator; this project is not affiliated with the creator. The rig in this video is [MrXen0's Blocky R15 Rig](https://mrxen0.gumroad.com/l/xrdqsb); it is not included here.*
+*Left: the original by [iShowSpeed on TikTok](https://www.tiktok.com/@ishowspeed/video/7715653287764102431). Right: what the skill made from it. The original clip belongs to its creator; this project is not affiliated with the creator. The character is the [Bouncy Model](#bouncy-model), a rig by MrXen0.*
 
 You get:
 
@@ -53,13 +53,12 @@ Settings go in `MyDance/dance.json`. [SKILL.md](SKILL.md) explains all of them.
 
 ![The Bouncy Model from the front, from the side and posed](examples/bouncy_model.png)
 
-[models/Bouncy_Model.blend](models/Bouncy_Model.blend) is an R15 character made for this project. It has the 15 Roblox part names and sizes, and a colour and a letter for every side, so you always see which way a part is turned.
+[models/Bouncy_Model.blend](models/Bouncy_Model.blend) is the R15 character from the video above.
 
-- **Dance on it:** put `"rig": "C:/path/to/Bouncy_Model.blend"` in `dance.json`. Leave the IK sliders at 0 for this.
-- **Pose it by hand:** select the armature, go to Pose Mode and turn the bones.
-- **Move hands and feet directly (IK):** select the `Root` bone (the big circle on the floor) and set its sliders such as `IK arm left` to 1, under Bone > Custom Properties. Then show the bone collection `IK controls` in the armature's settings and move the squares.
+**Made by MrXen0 (aka Pasta).** It is his [Roblox Blocky R15 Rig 1.2](https://mrxen0.gumroad.com/l/xrdqsb), only renamed, and without his control panel script, which may not be shared again. For the version with the panel, get it from his page. His license for the rig: free for commercial and non-commercial use; do not sell the rig or any modified versions.
 
-`scripts/bouncy.py` builds the file again.
+- **Dance on it:** put `"rig": "C:/path/to/Bouncy_Model.blend"` in `dance.json`.
+- **Pose it by hand:** select the armature and go to Pose Mode. The switches between IK and FK are custom properties of the bone `PROPERTIES`, above the head.
 
 ## Good to know
 

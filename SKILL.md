@@ -18,7 +18,7 @@ You need a link or a video file. If neither was given, ask for it and stop. Don'
 - looping, if the moves repeat
 - the character moves as seen in the video. If the video is a mirrored selfie and the user wants the real left and right, set `"mirror": true`
 
-**The user's own rig** (a .blend): put its full path in `dance.json` as `"rig": "C:/.../rig.blend"`. Everything else stays the same; the result is a new file and theirs is never changed. The armature needs bones named after the 15 R15 parts. Plain R15 bones and MrXen0's R15 rig (its FK controls get the keys) are recognised. For another control rig, list its bones and constraints first and give `"rig_map": {"LowerTorso": "control bone", ...}` for all 15 parts. Rigs from the internet are opened with their scripts switched off. No rig of their own but they want one to pose: use `SKILL/models/Bouncy_Model.blend`, the project's own R15 with FK and IK controls.
+**The user's own rig** (a .blend): put its full path in `dance.json` as `"rig": "C:/.../rig.blend"`. Everything else stays the same; the result is a new file and theirs is never changed. The armature needs bones named after the 15 R15 parts. Plain R15 bones and MrXen0's R15 rig (its FK controls get the keys) are recognised. For another control rig, list its bones and constraints first and give `"rig_map": {"LowerTorso": "control bone", ...}` for all 15 parts. Rigs from the internet are opened with their scripts switched off. No rig of their own but they want one to pose: use `SKILL/models/Bouncy_Model.blend` (MrXen0's Blocky R15 Rig without its script; keep his credit, never sell it).
 
 Make a folder `<NAME>_DANCE/` in the user's project folder (or the place the user names). Everything for the dance goes there.
 
