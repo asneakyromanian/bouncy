@@ -1,4 +1,4 @@
-# Dance to Roblox
+# Bouncy
 
 A skill for Claude Code. You give it a dance video (a link or a file). It rebuilds the dance on an R15 Roblox character in Blender.
 
