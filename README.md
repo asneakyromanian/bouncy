@@ -2,6 +2,10 @@
 
 A skill for Claude Code. You give it a dance video (a link or a file). It rebuilds the dance on an R15 Roblox character in Blender.
 
+![iShowSpeed's Balun dance on the left, the same dance on an R15 Roblox character on the right](examples/balun.gif)
+
+*Left: the original by [iShowSpeed on TikTok](https://www.tiktok.com/@ishowspeed/video/7715653287764102431). Right: what the skill made from it. The original clip belongs to its creator; this project is not affiliated with the creator.*
+
 You get:
 
 - a Blender file with the animated character, or with your own R15 rig
