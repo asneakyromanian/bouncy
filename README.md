@@ -2,9 +2,9 @@
 
 A skill for Claude Code. You give it a dance video (a link or a file). It rebuilds the dance on an R15 Roblox character in Blender.
 
-![iShowSpeed's Balun dance on the left, the same dance on an R15 Roblox character on the right](examples/balun.webp)
+![iShowSpeed's Balun dance on the left, the same dance on an R15 Roblox character on the right](examples/balun_bouncy.webp)
 
-*Left: the original by [iShowSpeed on TikTok](https://www.tiktok.com/@ishowspeed/video/7715653287764102431). Right: what the skill made from it. The original clip belongs to its creator; this project is not affiliated with the creator. The character is the [Bouncy Model](#bouncy-model), a rig by MrXen0.*
+*Left: the original by [iShowSpeed on TikTok](https://www.tiktok.com/@ishowspeed/video/7715653287764102431). Right: what the skill made from it. The original clip belongs to its creator; this project is not affiliated with the creator. The character is the [Bouncy Model](#bouncy-model).*
 
 You get:
 
@@ -51,14 +51,14 @@ Settings go in `MyDance/dance.json`. [SKILL.md](SKILL.md) explains all of them.
 
 ## Bouncy Model
 
-![The Bouncy Model from the front, from the side and posed](examples/bouncy_model_r15.png)
+![The Bouncy Model from the front, from the side and posed](examples/bouncy_model_no_face.png)
 
 [models/Bouncy_Model.blend](models/Bouncy_Model.blend) is the R15 character from the video above.
 
-**Made by MrXen0 (aka Pasta).** It is his [Roblox Blocky R15 Rig 1.2](https://mrxen0.gumroad.com/l/xrdqsb), only renamed, and without his control panel script, which may not be shared again. For the version with the panel, get it from his page. His license for the rig: free for commercial and non-commercial use; do not sell the rig or any modified versions.
+The body is Roblox's standard R15, from the `BlockyCharacter.fbx` file on [Roblox's resources page](https://create.roblox.com/docs/avatar/resources), without the face. The bones, controls, colours and letters are made for this project.
 
 - **Dance on it:** put `"rig": "C:/path/to/Bouncy_Model.blend"` in `dance.json`.
-- **Pose it by hand:** select the armature and go to Pose Mode. The switches between IK and FK are custom properties of the bone `PROPERTIES`, above the head.
+- **Pose it by hand:** select the armature and go to Pose Mode. To move a hand or foot and let the limb follow, set a slider such as `IK arm left` to 1 (custom properties of the bone `Root`) and show the bone collection `IK controls`.
 
 ## Good to know
 
